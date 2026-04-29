@@ -1,0 +1,10 @@
+[
+  {
+    "id": "user_1",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "password": "$2b$10$examplehashedpasswordhere",
+    "createdAt": "2025-01-15T10:30:00Z",
+    "updatedAt": "2025-01-15T10:30:00Z"
+  }
+]
